@@ -4,7 +4,7 @@
 #
 # This is master-debian as of 2026-08-22, tvheadend 4.3-2763~g45cbe4adb.
 # Pinning the index digest rather than a per-platform one keeps it multi-arch.
-FROM ghcr.io/tvheadend/tvheadend@sha256:56ea89e44a5f73e2a6a1af65409e78d5bf9568abaab046bdd5e84074cd87e7a1
+FROM ghcr.io/tvheadend/tvheadend@sha256:da45d095ad1b912b17dd778ca88bf86f28deafdd7557905ff379a78093b7a288
 
 # Upstream runs as the unprivileged tvheadend user, which cannot write the root
 # owned /data the Supervisor provides. Add-ons run as root by convention, so
