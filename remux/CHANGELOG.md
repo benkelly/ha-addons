@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.44.0
+
+- Update Remux to [v0.44.0](https://github.com/lostb1t/remux/releases/tag/v0.44.0).
+
 ## 0.43.2
 
 - Update Remux to [v0.43.2](https://github.com/lostb1t/remux/releases/tag/v0.43.2).
