@@ -174,8 +174,10 @@ an existing setting keeps working, but they record more than is sent.
 
 Minimum seconds between attempts, in each room. Defaults to `15`. Raise it if
 Shazam rate-limits your address. Silence costs nothing, because the add-on
-skips the request when it hears nothing. **Recognition** on the **Rooms** tab
-outranks this option.
+skips the request when it hears nothing. A camera's microphone is never
+silent, though, so give a camera room a **Quiet below** level in its form, or
+it asks about an empty room at every listen. **Recognition** on the **Rooms**
+tab outranks this option.
 
 ### `recognition_gap_seconds`
 
@@ -219,6 +221,11 @@ set, a clip whose median level is below it counts as silence: the room asks
 nothing and forgets the song. Try `-50` for a turntable. The `floor_db` of each
 room in `/api/status` shows the level to compare with. Leave it empty for a
 microphone or a camera, where quiet music can sit at that level too.
+
+This option is for every room. One room can have its own, which outranks it:
+set **Quiet below** in the room's form on the **Rooms** tab. **Test level**
+there reports the floor, once with nothing playing and once with music, and
+the level goes between the two.
 
 ### `mqtt_enabled`
 

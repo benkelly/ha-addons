@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.10.0
+
+- Update scrobSter to [v0.10.0](https://github.com/benkelly/scrobSter/releases/tag/v0.10.0).
+- A room can have its own quiet level: set **Quiet below** in the room's form
+  on the Rooms tab. A camera's microphone is never silent, so a camera room
+  asked Shazam about an empty room at every listen and was rate-limited. A
+  clip whose floor is below the level now asks nothing. Empty follows the
+  add-on's `quiet_dbfs`.
+- **Test level** reports the floor as well as the peak, to choose that level
+  from.
+- The database upgrades by itself on the first start.
+- No option changes.
+
 ## 0.9.0
 
 - Update scrobSter to [v0.9.0](https://github.com/benkelly/scrobSter/releases/tag/v0.9.0).
