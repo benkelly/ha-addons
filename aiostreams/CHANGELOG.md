@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.39.1
+
+- Update AIOStreams to [v2.39.1](https://github.com/Viren070/AIOStreams/releases/tag/v2.39.1).
+
 ## 2.39.0
 
 - Update AIOStreams to [v2.39.0](https://github.com/Viren070/AIOStreams/releases/tag/v2.39.0).
