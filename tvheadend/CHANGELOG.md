@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.3.3128
+
+- Update Tvheadend to upstream commit [cd95a7b44d28](https://github.com/tvheadend/tvheadend/commit/cd95a7b44d28ba0dd74b37a233ff778e71a0ee58).
+
 ## 4.3.3115
 
 - Update Tvheadend to upstream commit [bac071992c1f](https://github.com/tvheadend/tvheadend/commit/bac071992c1f600adfbb8acaea1be06d5c8de6db).
