@@ -1,6 +1,6 @@
 ---
 name: AIOStreams
-version: "2.39.2"
+version: "2.39.3"
 slug: aiostreams
 description: >-
   Consolidate multiple Stremio addons and debrid services into a single,
